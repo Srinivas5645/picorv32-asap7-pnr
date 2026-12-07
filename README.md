@@ -95,6 +95,5 @@ The kit is not stored here. The scripts expect it in `kit/`, copied from the ASA
 - CPU design: [PicoRV32](https://github.com/YosysHQ/picorv32) by Claire Xenia Wolf, ISC licence
 - Process kit: ASAP7, from Arizona State University with Arm
 - Tools: Yosys, OpenROAD
-- The scripts and this README were developed with help from an AI assistant (Claude)
 
 **Author:** Srinivas Narasimhan Kaushik
