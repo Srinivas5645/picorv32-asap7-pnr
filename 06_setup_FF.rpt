@@ -1,0 +1,37 @@
+Startpoint: resetn (input port clocked by clk)
+Endpoint: mem_la_write (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+ 200.00  200.00 ^ input external delay
+   7.08  207.08 ^ resetn (in)
+  17.18  224.26 ^ load_slew577/Y (BUFx6f_ASAP7_75t_R)
+  17.10  241.36 ^ load_slew573/Y (BUFx6f_ASAP7_75t_R)
+  17.34  258.70 ^ load_slew572/Y (BUFx6f_ASAP7_75t_R)
+  21.80  280.50 ^ load_slew570/Y (BUFx6f_ASAP7_75t_R)
+  19.43  299.93 ^ load_slew569/Y (BUFx6f_ASAP7_75t_R)
+  17.31  317.24 ^ load_slew568/Y (BUFx6f_ASAP7_75t_R)
+  22.66  339.90 ^ wire567/Y (BUFx6f_ASAP7_75t_R)
+  20.41  360.31 ^ _11165_/Y (AND3x1_ASAP7_75t_R)
+  21.93  382.24 ^ _11166_/Y (BUFx2_ASAP7_75t_R)
+  35.01  417.25 ^ _11167_/Y (BUFx2_ASAP7_75t_R)
+   0.76  418.01 ^ mem_la_write (out)
+         418.01   data arrival time
+
+1000.00 1000.00   clock clk (rise edge)
+   0.00 1000.00   clock network delay (propagated)
+ -20.00  980.00   clock uncertainty
+   0.00  980.00   clock reconvergence pessimism
+-200.00  780.00   output external delay
+         780.00   data required time
+---------------------------------------------------------
+         780.00   data required time
+        -418.01   data arrival time
+---------------------------------------------------------
+         361.99   slack (MET)
+
+

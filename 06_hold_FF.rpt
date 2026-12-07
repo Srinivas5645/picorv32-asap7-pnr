@@ -1,0 +1,29 @@
+Startpoint: _22308_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _22308_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+  92.57   92.57   clock network delay (propagated)
+   0.00   92.57 ^ _22308_/CLK (DFFHQNx1_ASAP7_75t_R)
+  37.78  130.34 ^ _22308_/QN (DFFHQNx1_ASAP7_75t_R)
+   7.83  138.17 v _19708_/Y (OAI22x1_ASAP7_75t_R)
+   0.05  138.22 v _22308_/D (DFFHQNx1_ASAP7_75t_R)
+         138.22   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+  96.82   96.82   clock network delay (propagated)
+   5.00  101.82   clock uncertainty
+  -4.26   97.57   clock reconvergence pessimism
+          97.57 ^ _22308_/CLK (DFFHQNx1_ASAP7_75t_R)
+  11.08  108.64   library hold time
+         108.64   data required time
+---------------------------------------------------------
+         108.64   data required time
+        -138.22   data arrival time
+---------------------------------------------------------
+          29.58   slack (MET)
+
+

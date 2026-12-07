@@ -1,0 +1,111 @@
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13156, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13189, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13222, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13255, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13288, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13321, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13354, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 14748, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 14781, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 14814, timing group from output port.
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file kit/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation picorv32 (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 101230 rc segments
+[INFO RCX-0439] Coupling Cap extraction picorv32 ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 55% of 107480 wires extracted
+[INFO RCX-0442] 100% of 107480 wires extracted
+[INFO RCX-0045] Extract 12535 nets, 113698 rsegs, 113698 caps, 160126 ccs
+[INFO RCX-0443] 12535 nets finished
+=== CORNER SS ===
+Clock clk
+ 194.19 source latency _21431_/CLK ^
+-174.42 target latency _22223_/CLK ^
+  20.00 clock uncertainty
+  -0.97 CRPR
+--------------
+  38.79 setup skew
+
+worst slack max 5.72
+worst slack min 14.86
+tns max 0.00
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13178, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13211, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13244, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13277, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13310, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13343, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13376, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 14772, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 14805, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 14838, timing group from output port.
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file kit/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation picorv32 (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 101230 rc segments
+[INFO RCX-0439] Coupling Cap extraction picorv32 ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 55% of 107480 wires extracted
+[INFO RCX-0442] 100% of 107480 wires extracted
+[INFO RCX-0045] Extract 12535 nets, 113698 rsegs, 113698 caps, 160126 ccs
+[INFO RCX-0443] 12535 nets finished
+=== CORNER TT ===
+Clock clk
+ 134.54 source latency _22280_/CLK ^
+-119.27 target latency _21979_/CLK ^
+  20.00 clock uncertainty
+  -0.66 CRPR
+--------------
+  34.61 setup skew
+
+worst slack max 282.22
+worst slack min 46.04
+tns max 0.00
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 9184, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 9217, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 9250, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 9283, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 9316, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 9349, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 9382, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 10518, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 10551, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 10584, timing group from output port.
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file kit/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation picorv32 (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 101230 rc segments
+[INFO RCX-0439] Coupling Cap extraction picorv32 ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 55% of 107480 wires extracted
+[INFO RCX-0442] 100% of 107480 wires extracted
+[INFO RCX-0045] Extract 12535 nets, 113698 rsegs, 113698 caps, 160126 ccs
+[INFO RCX-0443] 12535 nets finished
+=== CORNER FF ===
+Clock clk
+ 102.43 source latency _22280_/CLK ^
+ -89.87 target latency _21958_/CLK ^
+  20.00 clock uncertainty
+  -0.49 CRPR
+--------------
+  32.06 setup skew
+
+worst slack max 361.99
+worst slack min 29.58
+tns max 0.00

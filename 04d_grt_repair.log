@@ -1,0 +1,40 @@
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13156, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13189, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13222, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13255, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13288, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13321, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13354, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 14748, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 14781, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 14814, timing group from output port.
+worst slack max -22.70
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 186 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 186 out of 186 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   TNS      |  Viol  | Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            | Endpts | Endpt
+--------------------------------------------------------------------------------------------------------------
+        0 |       0 |       0 |        0 |      0 |     0 |    +0.0% |  -22.701 |     -514.3 |    186 | _22264_/D
+    final |       1 |     119 |      124 |      7 |    57 |    +1.0% |    7.991 |        0.0 |     35 | _22204_/D
+--------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0059] Removed 1 buffers.
+[INFO RSZ-0040] Inserted 124 buffers.
+[INFO RSZ-0051] Resized 119 instances: 119 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 57 instances.
+[INFO RSZ-0049] Cloned 7 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+Placement Analysis
+---------------------------------
+total displacement         80.6 u
+average displacement        0.0 u
+max displacement            1.1 u
+original HPWL           49861.8 u
+legalized HPWL          49924.5 u
+delta HPWL                    0 %
+
+Design area 1558 um^2 50% utilization.

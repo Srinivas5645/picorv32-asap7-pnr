@@ -1,0 +1,60 @@
+
+12. Printing statistics.
+
+=== picorv32 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+    11175        - wires
+    11557        - wire bits
+       84        - public wires
+      466        - public wire bits
+       27        - ports
+      409        - port bits
+    11455  1.4E+03 cells
+      243   21.258   AND2x2_ASAP7_75t_R
+      327   28.606   AND3x1_ASAP7_75t_R
+       45    4.593   AND4x1_ASAP7_75t_R
+       12      1.4   AND5x1_ASAP7_75t_R
+       11    2.566   AO211x2_ASAP7_75t_R
+      923   80.744   AO21x1_ASAP7_75t_R
+       89   12.976   AO221x1_ASAP7_75t_R
+       10     1.75   AO222x2_ASAP7_75t_R
+       19    2.493   AO22x1_ASAP7_75t_R
+        6      1.4   AO31x2_ASAP7_75t_R
+       88   10.264   AO32x1_ASAP7_75t_R
+       17    2.974   AOI211x1_ASAP7_75t_R
+      138   16.096   AOI21x1_ASAP7_75t_R
+        6    1.225   AOI221x1_ASAP7_75t_R
+        7    1.021   AOI22x1_ASAP7_75t_R
+      734   53.509   BUFx2_ASAP7_75t_R
+        1    0.087   BUFx3_ASAP7_75t_R
+        2    0.292   BUFx6f_ASAP7_75t_R
+     1597  465.685   DFFHQNx1_ASAP7_75t_R
+      852   37.266   INVx1_ASAP7_75t_R
+      134   17.583   MAJx2_ASAP7_75t_R
+     1937  169.449   NAND2x1_ASAP7_75t_R
+        4    0.642   NAND3x1_ASAP7_75t_R
+      291   25.457   NOR2x1_ASAP7_75t_R
+       10    1.604   NOR3x1_ASAP7_75t_R
+     1203  140.318   OA211x2_ASAP7_75t_R
+     1272   129.82   OA21x2_ASAP7_75t_R
+        2    0.467   OA221x2_ASAP7_75t_R
+       53    9.273   OA222x2_ASAP7_75t_R
+       46    6.707   OA22x2_ASAP7_75t_R
+        9    1.968   OA31x2_ASAP7_75t_R
+        7    1.021   OA33x2_ASAP7_75t_R
+      184   21.462   OAI21x1_ASAP7_75t_R
+       96   13.997   OAI22x1_ASAP7_75t_R
+      113    9.885   OR2x2_ASAP7_75t_R
+      631     55.2   OR3x1_ASAP7_75t_R
+       41    4.184   OR4x1_ASAP7_75t_R
+       27    3.149   OR5x1_ASAP7_75t_R
+        1    0.044   TIELOx1_ASAP7_75t_R
+      140   22.453   XNOR2x2_ASAP7_75t_R
+      127   20.368   XOR2x2_ASAP7_75t_R
+
+   Chip area for module '\picorv32': 1401.254640
+     of which used for sequential elements: 465.685200 (33.23%)
+

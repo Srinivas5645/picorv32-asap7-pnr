@@ -1,0 +1,7 @@
+kit/
+run*/
+final/
+*.odb
+*.spef
+*.def
+*.guide

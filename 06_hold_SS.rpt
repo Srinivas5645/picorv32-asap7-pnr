@@ -1,0 +1,29 @@
+Startpoint: resetn (input port clocked by clk)
+Endpoint: _22135_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+ 200.00  200.00 v input external delay
+   9.58  209.58 v resetn (in)
+  25.11  234.69 v _20195_/Y (AND3x1_ASAP7_75t_R)
+   0.04  234.73 v _22135_/D (DFFHQNx1_ASAP7_75t_R)
+         234.73   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+ 189.90  189.90   clock network delay (propagated)
+   5.00  194.90   clock uncertainty
+   0.00  194.90   clock reconvergence pessimism
+         194.90 ^ _22135_/CLK (DFFHQNx1_ASAP7_75t_R)
+  24.97  219.87   library hold time
+         219.87   data required time
+---------------------------------------------------------
+         219.87   data required time
+        -234.73   data arrival time
+---------------------------------------------------------
+          14.86   slack (MET)
+
+

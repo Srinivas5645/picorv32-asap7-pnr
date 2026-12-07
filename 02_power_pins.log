@@ -1,0 +1,18 @@
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO TAP-0004] Inserted 412 endcaps.
+[INFO TAP-0005] Inserted 208 tapcells.
+[INFO PDN-0001] Inserting grid: grid
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0067] Restrict pins [ pcpi_insn[0] pcpi_insn[10] pcpi_insn[11] pcpi_insn[12] pcpi_insn[13] ... ] to region 0.00u-57.80u at the LEFT edge.
+[INFO PPL-0067] Restrict pins [ mem_addr[0] mem_addr[10] mem_addr[11] mem_addr[12] mem_addr[13] ... ] to region 0.00u-57.80u at the RIGHT edge.
+[INFO PPL-0001] Number of available slots 2344
+[INFO PPL-0002] Number of I/O             409
+[INFO PPL-0003] Number of I/O w/sink      342
+[INFO PPL-0004] Number of I/O w/o sink    67
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 10952.64 um.

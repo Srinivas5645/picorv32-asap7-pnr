@@ -1,0 +1,78 @@
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13156, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13189, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13222, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13255, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13288, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13321, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 13354, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 14748, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 14781, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_SS.lib line 14814, timing group from output port.
+=== 04c_setup.odb SS ===
+Clock clk
+ 194.41 source latency _22063_/CLK ^
+-176.94 target latency _20847_/CLK ^
+  20.00 clock uncertainty
+  -0.85 CRPR
+--------------
+  36.62 setup skew
+
+worst slack max 14.44
+worst slack min 14.12
+Design area 1542 um^2 50% utilization.
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13178, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13211, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13244, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13277, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13310, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13343, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 13376, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 14772, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 14805, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_TT.lib line 14838, timing group from output port.
+=== 04c_setup.odb TT ===
+Clock clk
+ 135.07 source latency _22063_/CLK ^
+-123.05 target latency _20847_/CLK ^
+  20.00 clock uncertainty
+  -0.59 CRPR
+--------------
+  31.43 setup skew
+
+worst slack max 268.04
+worst slack min 46.55
+Design area 1542 um^2 50% utilization.
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 9184, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 9217, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 9250, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 9283, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 9316, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 9349, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 9382, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 10518, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 10551, timing group from output port.
+[WARNING STA-1212] kit/lib/SIMPLE_FF.lib line 10584, timing group from output port.
+=== 04c_setup.odb FF ===
+Clock clk
+ 103.92 source latency _21904_/CLK ^
+ -93.23 target latency _22248_/CLK ^
+  20.00 clock uncertainty
+  -2.07 CRPR
+--------------
+  28.61 setup skew
+
+worst slack max 367.88
+worst slack min 29.91
+Design area 1542 um^2 50% utilization.
